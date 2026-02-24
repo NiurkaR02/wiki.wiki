@@ -4,6 +4,19 @@
 > Este documento define el marco técnico mínimo que debe adaptarse en los proyectos frontend del ecosistema.
  
 ---
+
+## 🧭 Navegación
+ 
+| Sección | Descripción |
+|----------|--------------|
+| 🏗 [[Arquitectura]] | Estructura técnica del sistema |
+| ⚙️ [[Inicialización]] | Guía para levantar el proyecto |
+| 📐 [[Desarrollo]] | Estándares y buenas prácticas |
+| 🧪 [[Pruebas de Código]] | Estrategia de pruebas |
+| 📊 [[Calidad]] | Métricas y Sonar |
+| 🚀 [[Despliegues]] | Flujo de despliegue |
+ 
+---
  
 ## 🎯 Objetivo
  
@@ -60,24 +73,6 @@ Todo proyecto que adopte esta plantilla debe asegurar:
  
 ---
  
-# 📚 Estructura de la plantilla
- 
-Cada proyecto que use esta base debe documentar:
- 
- 
-## 🧭 Navegación
- 
-| Sección | Descripción |
-|----------|--------------|
-| 🏗 [[Arquitectura]] | Estructura técnica del sistema |
-| ⚙️ [[Inicialización]] | Guía para levantar el proyecto |
-| 📐 [[Desarrollo]] | Estándares y buenas prácticas |
-| 🧪 [[Pruebas de Código]] | Estrategia de pruebas |
-| 📊 [[Calidad]] | Métricas y Sonar |
-| 🚀 [[Despliegues]] | Flujo de despliegue |
- 
----
- 
 ## 🔄 Adaptación por proyecto
  
 Cada equipo debe completar esta plantilla con:
@@ -94,7 +89,7 @@ Cada equipo debe completar esta plantilla con:
  
 Esta plantilla debe mantenerse actualizada cuando:
  
-- cambien estándares técnicos
-- se definan nuevas prácticas
-- se incorporen herramientas
-- se ajusten procesos de despliegue
+- Cambien estándares técnicos
+- Se definan nuevas prácticas
+- Se incorporen herramientas
+- Se ajusten procesos de despliegue
