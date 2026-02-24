@@ -172,7 +172,7 @@ src/
         session-storage.service.js
         constants.js
  
-## 19. Sugerencias
+## Sugerencias
  
  
 Las Cells deben asegurar buenas prácticas de rendimiento:
