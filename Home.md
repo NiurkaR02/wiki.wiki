@@ -69,7 +69,7 @@ Cada proyecto que use esta base debe documentar:
  
 | Sección | Descripción |
 |----------|--------------|
-| 🏗 [(Arquitectura)] | Estructura técnica del sistema |
+| 🏗 [Arquitectura](https://github.com/NiurkaR02/wiki/wiki/Arquitectura) | Estructura técnica del sistema |
 | ⚙️ Instalación | Guía para levantar el proyecto |
 | 📐 Desarrollo | Estándares y buenas prácticas |
 | 🧪 Testing | Estrategia de pruebas |
