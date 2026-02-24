@@ -147,6 +147,8 @@ export const SESSION_KEYS = {
  
 ✅ Reglas Obligatorias
  
+Ejemplos: 
+
 ❗ Nunca usar sessionStorage directamente en IU, CC o DM.
 ❗ Toda key debe declararse en constants.js.
 ❗ El acceso debe hacerse mediante un servicio centralizado.
