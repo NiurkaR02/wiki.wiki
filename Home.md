@@ -1,7 +1,7 @@
 # 🏛 Plantilla Frontend de Desarrollo
  
 > Plantilla estándar de gobierno técnico para proyectos Frontend BBVA.  
-> Este documento define el marco técnico mínimo que debe adoptarse en los proyectos frontend del ecosistema.
+> Este documento define el marco técnico mínimo que debe adaptarse en los proyectos frontend del ecosistema.
  
 ---
  
