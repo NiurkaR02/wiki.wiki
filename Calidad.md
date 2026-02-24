@@ -79,40 +79,6 @@ componentes unicos divididos en sus funcionalidades:
  
 ---
  
-## 🧱 Estándar de capas: DM / CC / IU
-*
- 
-### ✅ Principios por capa
- 
-#### DM (Dominio)
-- ✅ **Puro**: sin dependencias de UI, sin HTTP directo, sin framework.
-- ✅ Funciones determinísticas (mismo input → mismo output).
-- ✅ Modelos y reglas en un solo lugar.
- 
-**DM NO debe:**
-- acceder a servicios HTTP
-- tocar almacenamiento local
- 
-#### CC (Coordinación)
-- ✅ llama servicios externos
-- ✅ maneja side effects
-- ✅ arma el flujo (ej. validación → llamada → mapping → estado)
- 
-**CC NO debe:**
-- tener lógica compleja de UI
-- replicar reglas del dominio
- 
-#### IU (UI)
-- ✅ presenta información
-- ✅ coordina interacción (eventos)
-- ✅ delega lógica a CC/DM
- 
-**IU NO debe:**
-- duplicar reglas de validación
-- hacer transformaciones pesadas
-- “inventarse” lógica del negocio
- 
----
  
 ## 🧠 Sugerencias de código para mantener calidad
  
